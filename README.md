@@ -26,6 +26,8 @@ However, if possible, it is recommended to use NPM instead of GPR.
 
 ---
 
+This config uses the `baseline widely available` query, which requires `browserslist` 4.26.0 or later. Older versions throw `Unknown browser query`. Tools that bundle their own `browserslist`, such as `eslint-plugin-compat` or `postcss-preset-env`, must also resolve 4.26.0 or later. Run `npm ls browserslist` to check.
+
 Add the `browserslist` key to your `package.json`.
 
 ```diff
