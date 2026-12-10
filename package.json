@@ -16,5 +16,13 @@
   "bugs": {
     "url": "https://github.com/github/browserslist-config/issues"
   },
-  "homepage": "https://github.com/github/browserslist-config#readme"
+  "homepage": "https://github.com/github/browserslist-config#readme",
+  "peerDependencies": {
+    "browserslist": ">=4.26.0"
+  },
+  "peerDependenciesMeta": {
+    "browserslist": {
+      "optional": true
+    }
+  }
 }
